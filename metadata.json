@@ -1,0 +1,6 @@
+{
+  "name": "Glyph Gold",
+  "description": "Create amazing 3D golden Arabic calligraphic designs and greeting cards. Select fonts, customize gradients, upload custom background images, drag and position text, and save your beautiful designs as PNGs directly to your gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
